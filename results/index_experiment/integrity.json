@@ -1,0 +1,10 @@
+{
+  "processes": 324,
+  "checked": 128716290,
+  "errors": 0,
+  "checksums_agree": true,
+  "peak_working_set_mib": 448.00390625,
+  "peak_private_mib": 31.97265625,
+  "conservative_memory_mib": 479.9765625,
+  "production_action": "Keep the original B; no tested candidate met the predeclared adoption criterion"
+}

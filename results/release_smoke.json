@@ -1,0 +1,38 @@
+[
+  {
+    "dataset": "uniform_dense_200M_uint32",
+    "expected": 0,
+    "actual": {
+      "algorithm": "B",
+      "key": 42,
+      "index": 0,
+      "prepare_ms": 10.4843,
+      "search_ms": 0.0008,
+      "peak_working_set_bytes": 16318464
+    }
+  },
+  {
+    "dataset": "uniform_sparse_200M_uint32",
+    "expected": 0,
+    "actual": {
+      "algorithm": "B",
+      "key": 18,
+      "index": 0,
+      "prepare_ms": 9.8106,
+      "search_ms": 0.0009,
+      "peak_working_set_bytes": 16318464
+    }
+  },
+  {
+    "dataset": "uniform_sparse_200M_uint32",
+    "expected": -1,
+    "actual": {
+      "algorithm": "B",
+      "key": 0,
+      "index": -1,
+      "prepare_ms": 9.8072,
+      "search_ms": 0.0001,
+      "peak_working_set_bytes": 16322560
+    }
+  }
+]

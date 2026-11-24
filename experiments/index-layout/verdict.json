@@ -1,0 +1,52 @@
+{
+  "independent_final_processes": 144,
+  "checked": 63308250,
+  "errors": 0,
+  "checksums_agree": true,
+  "max_peak_working_set_mib": 448.00390625,
+  "max_peak_private_mib": 31.97265625,
+  "max_conservative_memory_mib": 479.9765625,
+  "adoption_rule": "100k median total improvement >=3% AND independent-resampling bootstrap lower bound >0; dataset-specific",
+  "improvements": [
+    {
+      "dataset": "uniform_dense_200M_uint32",
+      "variant": "B_radix",
+      "median_total_gain_pct": 3.433379955015181,
+      "bootstrap_95pct_interval": [
+        -1.7241436006261157,
+        9.680856456319297
+      ],
+      "improvement_confirmed": false
+    },
+    {
+      "dataset": "uniform_dense_200M_uint32",
+      "variant": "B_tree",
+      "median_total_gain_pct": -3.8545918702894477,
+      "bootstrap_95pct_interval": [
+        -13.083843927122762,
+        4.4554712572158035
+      ],
+      "improvement_confirmed": false
+    },
+    {
+      "dataset": "uniform_sparse_200M_uint32",
+      "variant": "B_radix",
+      "median_total_gain_pct": 2.4101798533585406,
+      "bootstrap_95pct_interval": [
+        -0.5532667343988162,
+        6.035105044693823
+      ],
+      "improvement_confirmed": false
+    },
+    {
+      "dataset": "uniform_sparse_200M_uint32",
+      "variant": "B_tree",
+      "median_total_gain_pct": 0.8996613578059698,
+      "bootstrap_95pct_interval": [
+        -1.987384142906068,
+        4.880400551997455
+      ],
+      "improvement_confirmed": false
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "implementation": "B only",
+  "binary_sha256": "71511640fda4f7b75f7853968767dddcd70acce63290dca4500231968b35b10f",
+  "compiler_flags": "/std:c++17 /O2 /DNDEBUG /EHsc /W4 /utf-8 /MT",
+  "seed": 880301,
+  "profiles": {
+    "uniform_dense_200M_uint32": 262144,
+    "uniform_sparse_200M_uint32": 65536
+  },
+  "working_set_hard_max_mib": 448,
+  "memory_budget_mib": 512,
+  "cache": "uncontrolled; not reset",
+  "threads": 1,
+  "query_counts": [
+    1,
+    100,
+    10000,
+    100000,
+    1000000
+  ],
+  "repeats": 3
+}

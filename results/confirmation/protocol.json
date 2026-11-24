@@ -1,0 +1,88 @@
+{
+  "seed": 880301,
+  "chosen_from": "old comparison.csv, 100000 query median",
+  "frozen_configs": {
+    "uniform_dense_200M_uint32": {
+      "A": {
+        "id": "before_A_l32_a8_r0_float",
+        "options": {
+          "alg": "A",
+          "arithmetic": "float",
+          "attempts": 8,
+          "linear": 32,
+          "reuse": 0
+        }
+      },
+      "B": {
+        "id": "after_B_improve0",
+        "options": {
+          "alg": "B",
+          "gallop": 1,
+          "index-search": "binary",
+          "stride": 262144
+        }
+      },
+      "C": {
+        "id": "after_C_improve0",
+        "options": {
+          "alg": "C",
+          "bits": 8,
+          "branchless": 1,
+          "build": "boundary",
+          "direct": 1,
+          "linear": 16,
+          "partition": "high"
+        }
+      }
+    },
+    "uniform_sparse_200M_uint32": {
+      "A": {
+        "id": "after_A_improve2",
+        "options": {
+          "alg": "A",
+          "arithmetic": "float",
+          "attempts": 8,
+          "cached": 1,
+          "direct": 1,
+          "gallop": 1,
+          "linear": 16,
+          "reuse": 1
+        }
+      },
+      "B": {
+        "id": "after_B_improve0",
+        "options": {
+          "alg": "B",
+          "gallop": 1,
+          "index-search": "binary",
+          "stride": 65536
+        }
+      },
+      "C": {
+        "id": "before_C_b8_high_boundary_bl0_l0",
+        "options": {
+          "alg": "C",
+          "bits": 8,
+          "branchless": 0,
+          "build": "boundary",
+          "linear": 0,
+          "partition": "high"
+        }
+      }
+    }
+  },
+  "compiler_flags": "/std:c++17 /O2 /DNDEBUG /EHsc /W4 /utf-8 /MT",
+  "binary_sha256": "5d60d942bbdf350ee76ac60349d9c09cf3372eebf03240bcd69b28f66cc89c65",
+  "working_set_hard_max_mib": 448,
+  "memory_budget_mib": 512,
+  "query_counts": [
+    1,
+    100,
+    10000,
+    100000,
+    1000000
+  ],
+  "primary_repeats": 10,
+  "other_repeats": 3,
+  "os_cache": "uncontrolled, never reset"
+}

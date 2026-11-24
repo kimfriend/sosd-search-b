@@ -1,0 +1,25 @@
+# Generated datasets, queries and builds
+data/
+work/
+workloads/
+**/workloads/
+**/bin/
+build/
+dist/
+__pycache__/
+*.py[cod]
+*.obj
+*.pdb
+*.ilk
+*.exe
+*.bin
+*.zip
+*.7z
+uniform_*_uint32
+uniform_*_uint64
+.venv/
+venv/
+.env
+.env.*
+.DS_Store
+Thumbs.db

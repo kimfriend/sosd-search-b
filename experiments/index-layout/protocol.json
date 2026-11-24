@@ -1,0 +1,26 @@
+{
+  "tuning_seed": 194801,
+  "evaluation_seed": 194809,
+  "threads": 1,
+  "working_set_hard_max_mib": 448,
+  "memory_budget_mib": 512,
+  "profiles": {
+    "uniform_dense_200M_uint32": 262144,
+    "uniform_sparse_200M_uint32": 65536
+  },
+  "cache": "OS cache not reset, not cold-cache claims",
+  "primary_repeats": 12,
+  "other_repeats": 3,
+  "compiler_flags": "/std:c++17 /O2 /DNDEBUG /EHsc /W4 /utf-8 /MT",
+  "adoption_rule": "100k median total gain >=3% and bootstrap lower bound >0",
+  "course_types": [
+    "Array",
+    "Dynamic Array",
+    "Recursion",
+    "Binary Search Tree"
+  ],
+  "binary_sha256": {
+    "current": "71511640fda4f7b75f7853968767dddcd70acce63290dca4500231968b35b10f",
+    "experimental": "d55b32c14c7027116a80526195c57264eae540be7c7021c714f9bbfdc13ba26e"
+  }
+}

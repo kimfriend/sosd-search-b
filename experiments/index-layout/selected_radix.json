@@ -1,0 +1,10 @@
+{
+  "uniform_dense_200M_uint32": {
+    "index-search": "radix",
+    "radix-bits": 16
+  },
+  "uniform_sparse_200M_uint32": {
+    "index-search": "radix",
+    "radix-bits": 8
+  }
+}

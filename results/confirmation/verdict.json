@@ -1,0 +1,154 @@
+{
+  "seed": 880301,
+  "independent_processes": 132,
+  "checked": 58947714,
+  "errors": 0,
+  "checksums_agree": true,
+  "all_conditions_b_best": false,
+  "max_peak_working_set_mib": 448.0078125,
+  "max_peak_private_mib": 31.890625,
+  "winners": [
+    {
+      "dataset": "uniform_dense_200M_uint32",
+      "queries": 1,
+      "winner": "A",
+      "best_total_ms": 6.135,
+      "b_total_ms": 8.7888,
+      "b_is_best": false,
+      "b_over_best_pct": 43.25672371638143
+    },
+    {
+      "dataset": "uniform_dense_200M_uint32",
+      "queries": 100,
+      "winner": "A",
+      "best_total_ms": 6.3372,
+      "b_total_ms": 8.2096,
+      "b_is_best": false,
+      "b_over_best_pct": 29.546171810894407
+    },
+    {
+      "dataset": "uniform_dense_200M_uint32",
+      "queries": 10000,
+      "winner": "A",
+      "best_total_ms": 27.5884,
+      "b_total_ms": 30.1831,
+      "b_is_best": false,
+      "b_over_best_pct": 9.405039799335956
+    },
+    {
+      "dataset": "uniform_dense_200M_uint32",
+      "queries": 100000,
+      "winner": "A",
+      "best_total_ms": 177.89485,
+      "b_total_ms": 184.92705,
+      "b_is_best": false,
+      "b_over_best_pct": 3.9530093198313576
+    },
+    {
+      "dataset": "uniform_dense_200M_uint32",
+      "queries": 1000000,
+      "winner": "A",
+      "best_total_ms": 1376.9016,
+      "b_total_ms": 1554.0575,
+      "b_is_best": false,
+      "b_over_best_pct": 12.866271634806736
+    },
+    {
+      "dataset": "uniform_sparse_200M_uint32",
+      "queries": 1,
+      "winner": "A",
+      "best_total_ms": 6.2089,
+      "b_total_ms": 15.4491,
+      "b_is_best": false,
+      "b_over_best_pct": 148.82185250205347
+    },
+    {
+      "dataset": "uniform_sparse_200M_uint32",
+      "queries": 100,
+      "winner": "A",
+      "best_total_ms": 7.6328,
+      "b_total_ms": 15.4212,
+      "b_is_best": false,
+      "b_over_best_pct": 102.03857038046328
+    },
+    {
+      "dataset": "uniform_sparse_200M_uint32",
+      "queries": 10000,
+      "winner": "B",
+      "best_total_ms": 51.8932,
+      "b_total_ms": 51.8932,
+      "b_is_best": true,
+      "b_over_best_pct": 0.0
+    },
+    {
+      "dataset": "uniform_sparse_200M_uint32",
+      "queries": 100000,
+      "winner": "B",
+      "best_total_ms": 292.4794,
+      "b_total_ms": 292.4794,
+      "b_is_best": true,
+      "b_over_best_pct": 0.0
+    },
+    {
+      "dataset": "uniform_sparse_200M_uint32",
+      "queries": 1000000,
+      "winner": "B",
+      "best_total_ms": 2573.1884,
+      "b_total_ms": 2573.1884,
+      "b_is_best": true,
+      "b_over_best_pct": 0.0
+    }
+  ],
+  "combined_equal_query_counts": [
+    {
+      "queries_per_dataset": 1,
+      "winner": "A",
+      "median_sum_ms": {
+        "A": 12.5268,
+        "B": 24.2379,
+        "C": 20.9924
+      },
+      "note": "sum per repeat across separate Dense and Sparse process measurements"
+    },
+    {
+      "queries_per_dataset": 100,
+      "winner": "A",
+      "median_sum_ms": {
+        "A": 16.5825,
+        "B": 23.844700000000003,
+        "C": 23.0316
+      },
+      "note": "sum per repeat across separate Dense and Sparse process measurements"
+    },
+    {
+      "queries_per_dataset": 10000,
+      "winner": "B",
+      "median_sum_ms": {
+        "A": 140.3837,
+        "B": 81.7615,
+        "C": 156.8803
+      },
+      "note": "sum per repeat across separate Dense and Sparse process measurements"
+    },
+    {
+      "queries_per_dataset": 100000,
+      "winner": "B",
+      "median_sum_ms": {
+        "A": 902.39355,
+        "B": 480.2955,
+        "C": 864.6493
+      },
+      "note": "sum per repeat across separate Dense and Sparse process measurements"
+    },
+    {
+      "queries_per_dataset": 1000000,
+      "winner": "B",
+      "median_sum_ms": {
+        "A": 8087.3849,
+        "B": 4170.634,
+        "C": 8218.7144
+      },
+      "note": "sum per repeat across separate Dense and Sparse process measurements"
+    }
+  ]
+}

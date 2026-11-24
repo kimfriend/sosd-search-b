@@ -1,0 +1,10 @@
+{
+  "arrays": 1034,
+  "comparisons": 9685236,
+  "passed": true,
+  "integration_comparisons": 4966395,
+  "invalid_inputs_rejected": 16,
+  "unicode_paths_passed": true,
+  "raw_and_sosd_passed": true,
+  "only_B_selectable": true
+}
