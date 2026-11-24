@@ -39,11 +39,11 @@ B의 자료구조 결합 실험 — 수업 범위의 응용
   .\scripts\build.ps1
   .\baseline\scripts\build.ps1
   python .\scripts\test.py
-  python .\scripts\experiment.py --data-dir ..\..\work\data
-  python .\scripts\focus.py --data-dir ..\..\work\data
+  python .\scripts\experiment.py --data-dir ..\..\data
+  python .\scripts\focus.py --data-dir ..\..\data
   python .\scripts\report.py
-  .\bin\sosd.exe --data ..\..\work\data\uniform_sparse_200M_uint32 --key 18 --index-search radix --radix-bits 8
-  .\bin\sosd.exe --data ..\..\work\data\uniform_sparse_200M_uint32 --key 18 --index-search eytzinger
+  .\bin\sosd.exe --data ..\..\data\uniform_sparse_200M_uint32 --key 18 --index-search radix --radix-bits 8
+  .\bin\sosd.exe --data ..\..\data\uniform_sparse_200M_uint32 --key 18 --index-search eytzinger
   소스의 eytzinger 명칭은 완전 이진 트리의 배열 배치 방법을 가리킨다.
   별도 Learned Index나 외부 검색 라이브러리는 사용하지 않는다.
   이 실행 파일은 실험용이며 기본 배포본과 구분된다.

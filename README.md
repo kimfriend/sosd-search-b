@@ -23,6 +23,8 @@ python .\scripts\benchmark.py --data-dir .\data
 python .\scripts\report.py
 ```
 
+Release의 B ZIP과 실험 ZIP을 같은 폴더에 풀면 `sosd-search/experiments/index-layout`까지 함께 구성됩니다.
+
 원본 데이터 약 **1.6GB**, 생성 질의, 빌드 산출물은 Git에서 제외했습니다. 공식 생성기와 데이터 SHA256은 포함합니다. 사전 빌드 실행 파일과 동일한 고정 질의는 GitHub Release의 ZIP에서 받을 수 있습니다.
 
 ## 결과와 제약
