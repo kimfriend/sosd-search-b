@@ -1,0 +1,12 @@
+{
+  "arrays": 1034,
+  "comparisons": 12473458,
+  "passed": true,
+  "integration_comparisons": 11833418,
+  "malformed_and_option_rejections": 13,
+  "unicode_paths_passed": true,
+  "raw_and_sosd_passed": true,
+  "chunk_build_passed": true,
+  "unicode_directory_build_passed": true,
+  "oversized_index_rejected_before_allocation": true
+}

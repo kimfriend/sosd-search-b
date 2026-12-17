@@ -46,6 +46,8 @@ B가 모든 조건에서 가장 빠르다는 결론은 아닙니다. 추가 비�
 
 검색 코드는 Array, Dynamic Array, Pointers, Templates, Recursion, Trees 등 수업 범위와 그 응용을 사용합니다. 외부 검색 라이브러리나 Learned Index는 사용하지 않습니다.
 
+[B 탐색 개선 설계](experiments/search-design)는 표본을 재사용하는 보간 보정과 배열 기반 압축 탐색을 다룹니다. 원본 2억 개 데이터의 구간별 개수 및 인접 차이 분석 JSON과 재실행 스크립트를 함께 제공합니다. 새 탐색 후보의 성능 측정은 아직 진행 전입니다.
+
 ## 파일 구성
 
 | 경로 | 내용 |
@@ -54,6 +56,8 @@ B가 모든 조건에서 가장 빠르다는 결론은 아닙니다. 추가 비�
 | `scripts/` | 빌드, 데이터 생성, 테스트, 벤치마크, 보고서 생성 |
 | `results/` | 실제 측정 CSV 및 정확성·메모리 검증 기록 |
 | `experiments/index-layout/` | B 응용 실험 코드와 결과 |
+| `experiments/original-comparison/` | 초기 A/B/C 원시 실측, 정확성 기록과 보고서 |
+| `experiments/search-design/` | 보간·압축 설계, 원본 데이터 분석과 재현 스크립트 |
 | `docs/RESULTS.md` | GitHub에서 읽는 결과 요약 |
 | `REPORT.html` | 최종 B 상세 보고서 |
 

@@ -1,0 +1,116 @@
+{
+  "analysis_type": "read-only dataset statistics and exact proposed encoded size; no search-speed measurement",
+  "escape_format": "uint8 gap 0..254; marker 255 followed by uint32 gap; block bases stored in 12-byte checkpoints",
+  "datasets": [
+    {
+      "dataset": "uniform_dense_200M_uint32",
+      "count": 200000000,
+      "min": 42,
+      "max": 200000041,
+      "duplicate_adjacent_pairs": 0,
+      "maximum_gap": 1,
+      "raw_mib": 762.939453125,
+      "block_delta_designs": [
+        {
+          "block_length": 64,
+          "blocks": 3125000,
+          "non_anchor_gaps": 196875000,
+          "gaps_requiring_escape": 0,
+          "payload_bytes": 196875000,
+          "checkpoint_bytes": 37500000,
+          "exact_representation_bytes": 234375000,
+          "exact_representation_mib": 223.51741790771484,
+          "safe_capacity_upper_bound_bytes": 237512252,
+          "safe_capacity_upper_bound_mib": 226.50933456420898
+        },
+        {
+          "block_length": 128,
+          "blocks": 1562500,
+          "non_anchor_gaps": 198437500,
+          "gaps_requiring_escape": 0,
+          "payload_bytes": 198437500,
+          "checkpoint_bytes": 18750000,
+          "exact_representation_bytes": 217187500,
+          "exact_representation_mib": 207.12614059448242,
+          "safe_capacity_upper_bound_bytes": 220324752,
+          "safe_capacity_upper_bound_mib": 210.11805725097656
+        },
+        {
+          "block_length": 256,
+          "blocks": 781250,
+          "non_anchor_gaps": 199218750,
+          "gaps_requiring_escape": 0,
+          "payload_bytes": 199218750,
+          "checkpoint_bytes": 9375000,
+          "exact_representation_bytes": 208593750,
+          "exact_representation_mib": 198.9305019378662,
+          "safe_capacity_upper_bound_bytes": 211731002,
+          "safe_capacity_upper_bound_mib": 201.92241859436035
+        }
+      ],
+      "elias_fano_base_bit_arrays_mib": 47.6837158203125,
+      "elias_fano_low_bits": 0,
+      "elias_fano_note": "Theoretical raw bit arrays only; rank/select metadata and construction buffers are additional.",
+      "analysis_seconds": 1.3620389999999816,
+      "analysis_memory": {
+        "peak_working_set_mib": 37.8359375,
+        "peak_private_mib": 381.671875
+      }
+    },
+    {
+      "dataset": "uniform_sparse_200M_uint32",
+      "count": 200000000,
+      "min": 18,
+      "max": 4294967294,
+      "duplicate_adjacent_pairs": 4584227,
+      "maximum_gap": 406,
+      "raw_mib": 762.939453125,
+      "block_delta_designs": [
+        {
+          "block_length": 64,
+          "blocks": 3125000,
+          "non_anchor_gaps": 196875000,
+          "gaps_requiring_escape": 1364,
+          "payload_bytes": 196880456,
+          "checkpoint_bytes": 37500000,
+          "exact_representation_bytes": 234380456,
+          "exact_representation_mib": 223.52262115478516,
+          "safe_capacity_upper_bound_bytes": 301747032,
+          "safe_capacity_upper_bound_mib": 287.76839447021484
+        },
+        {
+          "block_length": 128,
+          "blocks": 1562500,
+          "non_anchor_gaps": 198437500,
+          "gaps_requiring_escape": 1373,
+          "payload_bytes": 198442992,
+          "checkpoint_bytes": 18750000,
+          "exact_representation_bytes": 217192992,
+          "exact_representation_mib": 207.13137817382812,
+          "safe_capacity_upper_bound_bytes": 284559532,
+          "safe_capacity_upper_bound_mib": 271.3771171569824
+        },
+        {
+          "block_length": 256,
+          "blocks": 781250,
+          "non_anchor_gaps": 199218750,
+          "gaps_requiring_escape": 1379,
+          "payload_bytes": 199224266,
+          "checkpoint_bytes": 9375000,
+          "exact_representation_bytes": 208599266,
+          "exact_representation_mib": 198.9357624053955,
+          "safe_capacity_upper_bound_bytes": 275965782,
+          "safe_capacity_upper_bound_mib": 263.1814785003662
+        }
+      ],
+      "elias_fano_base_bit_arrays_mib": 151.20928955078125,
+      "elias_fano_low_bits": 4,
+      "elias_fano_note": "Theoretical raw bit arrays only; rank/select metadata and construction buffers are additional.",
+      "analysis_seconds": 1.409378199999992,
+      "analysis_memory": {
+        "peak_working_set_mib": 37.8359375,
+        "peak_private_mib": 381.671875
+      }
+    }
+  ]
+}

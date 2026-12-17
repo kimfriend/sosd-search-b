@@ -1,0 +1,88 @@
+{
+  "uniform_dense_200M_uint32": {
+    "A": {
+      "id": "A_l32_a8_r0_float",
+      "options": {
+        "alg": "A",
+        "arithmetic": "float",
+        "attempts": 8,
+        "linear": 32,
+        "reuse": 0
+      }
+    },
+    "B": {
+      "id": "B_s262144_binary",
+      "options": {
+        "alg": "B",
+        "index-search": "binary",
+        "stride": 262144
+      }
+    },
+    "C": {
+      "id": "C_b8_high_boundary_bl1_l16",
+      "options": {
+        "alg": "C",
+        "bits": 8,
+        "branchless": 1,
+        "build": "boundary",
+        "linear": 16,
+        "partition": "high"
+      }
+    },
+    "D": {
+      "id": "D_direct_guarded",
+      "options": {
+        "alg": "D"
+      }
+    },
+    "std": {
+      "id": "std",
+      "options": {
+        "alg": "std"
+      }
+    }
+  },
+  "uniform_sparse_200M_uint32": {
+    "A": {
+      "id": "A_l16_a8_r0_float",
+      "options": {
+        "alg": "A",
+        "arithmetic": "float",
+        "attempts": 8,
+        "linear": 16,
+        "reuse": 0
+      }
+    },
+    "B": {
+      "id": "B_s65536_binary",
+      "options": {
+        "alg": "B",
+        "index-search": "binary",
+        "stride": 65536
+      }
+    },
+    "C": {
+      "id": "C_b8_high_boundary_bl0_l0",
+      "options": {
+        "alg": "C",
+        "bits": 8,
+        "branchless": 0,
+        "build": "boundary",
+        "linear": 0,
+        "partition": "high"
+      }
+    },
+    "D": {
+      "id": "D_direct_guarded",
+      "options": {
+        "alg": "D"
+      }
+    },
+    "std": {
+      "id": "std",
+      "options": {
+        "alg": "std"
+      }
+    }
+  }
+}

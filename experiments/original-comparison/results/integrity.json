@@ -1,0 +1,9 @@
+{
+  "processes": 1252,
+  "checked": 387517134,
+  "errors": 0,
+  "checksums_agree": true,
+  "max_peak_working_set_mib": 448.0078125,
+  "max_peak_private_mib": 31.890625,
+  "max_conservative_ws_plus_private_mib": 479.8984375
+}

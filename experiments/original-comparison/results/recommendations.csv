@@ -1,0 +1,11 @@
+﻿dataset,queries,winner,algorithm,median_total_ms,primary_abc_winner,primary_abc_median_ms
+uniform_dense_200M_uint32,1,before_A_l32_a8_r0_float,A,5.2686,before_A_l32_a8_r0_float,5.2686
+uniform_dense_200M_uint32,100,after_A_improve1,A,5.8278,after_A_improve1,5.8278
+uniform_dense_200M_uint32,10000,control_D_direct_guarded,D,27.3473,after_A_improve1,27.3716
+uniform_dense_200M_uint32,100000,before_A_l32_a8_r0_float,A,171.51825000000002,before_A_l32_a8_r0_float,171.51825000000002
+uniform_dense_200M_uint32,1000000,control_D_direct_guarded,D,1451.5725,before_A_l32_a8_r0_float,1507.3793
+uniform_sparse_200M_uint32,1,after_A_improve2,A,5.9104,after_A_improve2,5.9104
+uniform_sparse_200M_uint32,100,after_A_improve2,A,7.2094,after_A_improve2,7.2094
+uniform_sparse_200M_uint32,10000,after_B_improve0,B,51.2902,after_B_improve0,51.2902
+uniform_sparse_200M_uint32,100000,after_B_improve0,B,298.67370000000005,after_B_improve0,298.67370000000005
+uniform_sparse_200M_uint32,1000000,before_C_b8_high_boundary_bl0_l0,C,6029.1785,before_C_b8_high_boundary_bl0_l0,6029.1785

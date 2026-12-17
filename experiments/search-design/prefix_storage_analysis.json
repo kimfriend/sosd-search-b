@@ -1,0 +1,113 @@
+{
+  "analysis_type": "Actual sorted-data occupancy and calculated proposed representation sizes. Not allocated candidate memory or search-speed measurements.",
+  "representation": "uint32 prefix start/end offsets plus packed low bits in original order. Range-trimmed directory includes a sentinel.",
+  "datasets": [
+    {
+      "dataset": "uniform_dense_200M_uint32",
+      "count": 200000000,
+      "min": 42,
+      "max": 200000041,
+      "prefix_bits_for_occupancy": 24,
+      "nonempty_buckets": 781251,
+      "mean_keys_per_nonempty_bucket": 255.99967232041942,
+      "maximum_keys_in_bucket": 256,
+      "occupancy_histogram": {
+        "42": 1,
+        "214": 1,
+        "256": 781249
+      },
+      "proposed_prefix_layouts": [
+        {
+          "prefix_bits": 16,
+          "low_bits": 16,
+          "directory_bytes": 12212,
+          "packed_payload_bytes": 400000000,
+          "representation_mib": 381.48137283325195
+        },
+        {
+          "prefix_bits": 20,
+          "low_bits": 12,
+          "directory_bytes": 195320,
+          "packed_payload_bytes": 300000000,
+          "representation_mib": 286.28856658935547
+        },
+        {
+          "prefix_bits": 24,
+          "low_bits": 8,
+          "directory_bytes": 3125008,
+          "packed_payload_bytes": 200000000,
+          "representation_mib": 193.71510314941406
+        }
+      ]
+    },
+    {
+      "dataset": "uniform_sparse_200M_uint32",
+      "count": 200000000,
+      "min": 18,
+      "max": 4294967294,
+      "prefix_bits_for_occupancy": 24,
+      "nonempty_buckets": 16777110,
+      "mean_keys_per_nonempty_bucket": 11.921004273083982,
+      "maximum_keys_in_bucket": 34,
+      "occupancy_histogram": {
+        "1": 1389,
+        "2": 8051,
+        "3": 31646,
+        "4": 93518,
+        "5": 224247,
+        "6": 443941,
+        "7": 757291,
+        "8": 1128379,
+        "9": 1493305,
+        "10": 1782983,
+        "11": 1930610,
+        "12": 1918525,
+        "13": 1759947,
+        "14": 1498465,
+        "15": 1190273,
+        "16": 887065,
+        "17": 621613,
+        "18": 411994,
+        "19": 257860,
+        "20": 154557,
+        "21": 87299,
+        "22": 47004,
+        "23": 24369,
+        "24": 12244,
+        "25": 5796,
+        "26": 2717,
+        "27": 1180,
+        "28": 504,
+        "29": 216,
+        "30": 76,
+        "31": 33,
+        "32": 7,
+        "33": 4,
+        "34": 2
+      },
+      "proposed_prefix_layouts": [
+        {
+          "prefix_bits": 16,
+          "low_bits": 16,
+          "directory_bytes": 262148,
+          "packed_payload_bytes": 400000000,
+          "representation_mib": 381.71973037719727
+        },
+        {
+          "prefix_bits": 20,
+          "low_bits": 12,
+          "directory_bytes": 4194308,
+          "packed_payload_bytes": 300000000,
+          "representation_mib": 290.10229873657227
+        },
+        {
+          "prefix_bits": 24,
+          "low_bits": 8,
+          "directory_bytes": 67108868,
+          "packed_payload_bytes": 200000000,
+          "representation_mib": 254.73486709594727
+        }
+      ]
+    }
+  ]
+}

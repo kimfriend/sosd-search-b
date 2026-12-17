@@ -1,0 +1,10 @@
+{
+  "tuning_binary_sha256": "D7190C7F4A364E5DAF3A993FB82334FB90393DC830DAA5FFBFCF538BB6708BDC",
+  "final": "Version 2: plain std::lower_bound baseline without min/max guard; probe-anchor improvement flag; oversized sample allocation rejection. All final and before/after variants use this same Release executable.",
+  "tuning": "Original parameter sweep; std control used common min/max guard. A/B/C core default behavior unchanged for final evaluation.",
+  "final_binary_sha256": "5D60D942BBDF350EE76AC60349D9C09CF3372EEBF03240BCD69B28F66CC89C65",
+  "final_sources_sha256": {
+    "main_cpp": "7C557D26FAB71B654DC0B45A6A298F2ED68E0FBD53EEA1CDD0D4D88EE086A01E",
+    "search_hpp": "ECE3C998712F9758213FF47DB1665AB721C2C37F568507BEC783A73FAFC42912"
+  }
+}

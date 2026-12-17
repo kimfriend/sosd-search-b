@@ -1,0 +1,73 @@
+{
+  "uniform_dense_200M_uint32": {
+    "A": {
+      "id": "A_improve1",
+      "options": {
+        "alg": "A",
+        "arithmetic": "float",
+        "attempts": 8,
+        "cached": 1,
+        "gallop": 1,
+        "linear": 32,
+        "reuse": 1
+      }
+    },
+    "B": {
+      "id": "B_improve0",
+      "options": {
+        "alg": "B",
+        "gallop": 1,
+        "index-search": "binary",
+        "stride": 262144
+      }
+    },
+    "C": {
+      "id": "C_improve0",
+      "options": {
+        "alg": "C",
+        "bits": 8,
+        "branchless": 1,
+        "build": "boundary",
+        "direct": 1,
+        "linear": 16,
+        "partition": "high"
+      }
+    }
+  },
+  "uniform_sparse_200M_uint32": {
+    "A": {
+      "id": "A_improve2",
+      "options": {
+        "alg": "A",
+        "arithmetic": "float",
+        "attempts": 8,
+        "cached": 1,
+        "direct": 1,
+        "gallop": 1,
+        "linear": 16,
+        "reuse": 1
+      }
+    },
+    "B": {
+      "id": "B_improve0",
+      "options": {
+        "alg": "B",
+        "gallop": 1,
+        "index-search": "binary",
+        "stride": 65536
+      }
+    },
+    "C": {
+      "id": "C_improve0",
+      "options": {
+        "alg": "C",
+        "bits": 8,
+        "branchless": 0,
+        "build": "boundary",
+        "direct": 1,
+        "linear": 0,
+        "partition": "high"
+      }
+    }
+  }
+}
